@@ -1,0 +1,14 @@
+import { useEffect, useState } from "react";
+
+// Debounces a fast-changing value (e.g. search input) so consumers
+// only react after the value has settled for `delay` ms.
+export function useDebounce(value, delay = 400) {
+  const [debounced, setDebounced] = useState(value);
+
+  useEffect(() => {
+    const timer = setTimeout(() => setDebounced(value), delay);
+    return () => clearTimeout(timer);
+  }, [value, delay]);
+
+  return debounced;
+}
