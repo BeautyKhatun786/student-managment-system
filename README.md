@@ -167,3 +167,4 @@ Authorization: Bearer <token>
 
 - Never commit `.env` files — use the provided `.env.example` files as a template.
 - Change the default admin password before deploying to production.
+"# student-managment-system" 
